@@ -9,8 +9,6 @@ You can also find my articles on <a href="https://www.researchgate.net/profile/L
 
 {% include base_path %}
 
-[10] Ravazzolo, F., Rossini, L., and Viselli, A. (2026) – ["Power Play: How Structural Shocks Drive European Electricity Markets"](https://arxiv.org/abs/2611.37174), _arXiv:2611.37174_ (R&R)
-
 [9] Bastianin, A., Rossini, L, and Zoso, M (2026) – ["Quantifying Demand Shocks in the Green and Digital Transition"](https://arxiv.org/abs/2606.27842), _arXiv:2606.27842_
 
 [8] De Bortoli, P, Ferrari, D., Ravazzolo, F., and Rossini, L. (2026) - ["Model selection confidence sets for time series models with applications to electricity load data"](https://arxiv.org/abs/2602.16527v1), _arXiv:2602.16527_ (R&R)
