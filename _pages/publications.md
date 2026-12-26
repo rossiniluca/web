@@ -9,6 +9,8 @@ You can also find my articles on <a href="https://scholar.google.com/citations?u
 
 {% include base_path %}
 
+[32] Ravazzolo, F., Rossini, L., and Viselli, A. (2026) – ["Power Play: How Structural Shocks Drive European Electricity Markets"](https://arxiv.org/abs/2611.37174), _Energy Economics_, Forthcoming
+
 [31]  Bastianin, A., Rossini, L., and Tonni, L. (202X) - ["A Real-Time Framework for Forecasting Metal Prices"](https://www.feem.it/publications/a-real-time-framework-for-forecasting-metal-prices/). _International Journal of Forecasting_, Forthcoming
 
 [30] Cortese, F. and Rossini, L. (2027) – ["Infinite hidden Markov models for cylindrical data"](https://www.sciencedirect.com/science/article/pii/S0167715226003597), _Statistics and Probability Letters_, 242, 110995 
